@@ -10,7 +10,7 @@ npm install @calendoro/atoms
 import { CalendoroBooker, CalendoroEmbed, CalendoroPopupButton } from "@calendoro/atoms";
 
 // A native, unstyled form on the public API: every element takes your CSS.
-<CalendoroBooker apiUrl="https://api.calendoro.app" username="ann" slug="intro" />
+<CalendoroBooker apiUrl="https://api.calendoro.com" username="ann" slug="intro" />
 
 // The hosted page in a frame, inline or behind a button.
 <CalendoroEmbed url="https://your-calendoro-site/ann/intro" />
